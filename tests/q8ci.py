@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q8ci', 'points': 3, 'suites': [{'cases': [{'code': ">>> assert X_test_secret_scaled.shape == X_test_secret.shape\n>>> assert hasattr(scaler, 'mean_') and hasattr(scaler, 'scale_')\n>>> assert np.isfinite(X_test_secret_scaled).all()\n>>> _expected = (X_test_secret - scaler.mean_) / scaler.scale_\n>>> np.testing.assert_allclose(X_test_secret_scaled, _expected, rtol=1e-06, atol=1e-06)\n", 'hidden': False, 'locked': False, 'points': 1}, {'code': '>>> assert isinstance(y_pred_angles, np.ndarray)\n>>> assert y_pred_angles.dtype == np.float64\n>>> assert y_pred_angles.shape == (len(X_test_secret),)\n', 'hidden': False, 'locked': False, 'points': 1}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

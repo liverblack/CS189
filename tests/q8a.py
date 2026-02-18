@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q8a', 'points': 3, 'suites': [{'cases': [{'code': ">>> assert isinstance(model_rotation_regression, MLPRegressor)\n>>> assert hasattr(model_rotation_regression, 'coefs_') and len(model_rotation_regression.coefs_) > 0\n", 'hidden': False, 'locked': False, 'points': 1}, {'code': ">>> assert 'loss_df' in globals()\n", 'hidden': False, 'locked': False, 'points': 0}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

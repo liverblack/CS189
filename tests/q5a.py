@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q5a', 'points': 2, 'suites': [{'cases': [{'code': ">>> assert len(prices_test) == len(test_df), 'prices_test and test_df have different lengths'\n>>> assert 'price_prediction' in prices_test.columns, 'price_prediction column not found in prices_test'\n>>> assert isinstance(price_model, LinearRegression), 'price_model is not a LinearRegression model'\n", 'hidden': False, 'locked': False}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

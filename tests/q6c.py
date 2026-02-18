@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q6c', 'points': 1, 'suites': [{'cases': [{'code': '>>> assert isinstance(conf_matrix, np.ndarray)\n>>> assert conf_matrix.shape == (len(model.classes_), len(model.classes_))\n>>> assert conf_matrix.sum() == len(y_test_secret)\n>>> assert np.issubdtype(conf_matrix.dtype, np.integer)\n', 'hidden': False, 'locked': False, 'points': 1}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

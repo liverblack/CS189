@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q7a', 'points': 3, 'suites': [{'cases': [{'code': '>>> assert isinstance(X_train_rotated, np.ndarray)\n>>> assert isinstance(y_train_augmented, np.ndarray)\n', 'hidden': False, 'locked': False, 'points': 1}, {'code': '>>> assert X_train_rotated.shape[1] == 784\n>>> assert X_train_rotated.shape[0] == 3000 * num_rotations_per_image\n', 'hidden': False, 'locked': False, 'points': 1}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q6a', 'points': 3, 'suites': [{'cases': [{'code': '>>> assert isinstance(test_secret_df, pd.DataFrame)\n', 'hidden': False, 'locked': False, 'points': 0.5}, {'code': '>>> assert len(test_secret_df) == 2000\n', 'hidden': False, 'locked': False, 'points': 0.5}, {'code': ">>> assert 'correct' in test_secret_df.columns\n", 'hidden': False, 'locked': False, 'points': 1}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

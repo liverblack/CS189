@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q8b', 'points': 3, 'suites': [{'cases': [{'code': '>>> assert len(y_pred_angles) == len(X_test_rotated_sc)\n', 'hidden': False, 'locked': False, 'points': 1}, {'code': '>>> assert isinstance(mse, float)\n>>> assert isinstance(rmse, float)\n>>> assert mse >= 0\n>>> assert rmse >= 0\n', 'hidden': False, 'locked': False, 'points': 1}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}

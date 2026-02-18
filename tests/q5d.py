@@ -1,0 +1,3 @@
+OK_FORMAT = True
+
+test = {'name': 'q5d', 'points': 2, 'suites': [{'cases': [{'code': ">>> assert 'misclassified_price_error' in locals(), 'misclassified_price_error is not defined'\n>>> assert 'correctly_classified_price_error' in locals(), 'correctly_classified_price_error is not defined'\n>>> assert isinstance(misclassified_price_error, float), 'misclassified_price_error is not a float'\n>>> assert isinstance(correctly_classified_price_error, float), 'correctly_classified_price_error is not a float'\n", 'hidden': False, 'locked': False}], 'scored': True, 'setup': '', 'teardown': '', 'type': 'doctest'}]}
